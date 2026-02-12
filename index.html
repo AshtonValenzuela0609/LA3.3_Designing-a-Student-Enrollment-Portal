@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADEi University Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ADEi University</h1>
+        <h2>Digital Registrar Enrollment Form</h2>
+    </header>
+
+    <form id="registrationForm">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <div class="grid-row-4">
+                <div>
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" name="fname" required>
+                </div>
+                <div>
+                    <label for="mname">Middle Name</label>
+                    <input type="text" id="mname" name="mname">
+                </div>
+                <div>
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" name="lname" required>
+                </div>
+                <div>
+                    <label for="suffix">Suffix</label>
+                    <input type="text" id="suffix" name="suffix" placeholder="Jr., III">
+                </div>
+            </div>
+
+            <div class="grid-row-3">
+                <div>
+                    <label>Date of Birth</label>
+                    <input type="date" onkeydown="return false" required>
+                </div>
+                <div>
+                    <label>Gender</label>
+                    <select>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="non-binary">Non-binary</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Nationality</label>
+                    <select>
+                        <option>Filipino</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic History (Senior High School)</legend>
+            <div class="grid-row-2">
+                <div>
+                    <label>SHS School Name</label>
+                    <input type="text" required>
+                </div>
+                <div>
+                    <label>Year Graduated</label>
+                    <input type="number" min="1900" max="2026">
+                </div>
+            </div>
+            <label>SHS Address</label>
+            <input type="text" class="full-width">
+        </fieldset>
+
+        <button type="submit" class="submit-btn">Submit Registration</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
